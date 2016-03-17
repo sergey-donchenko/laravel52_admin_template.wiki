@@ -6,3 +6,4 @@ The AuthServiceProvider which ships with Laravel serves as a convenient location
 
 1. [Define the limitation](https://laravel.com/docs/5.1/authorization#defining-abilities)
 1. [Apply the limitation](https://laravel.com/docs/5.1/authorization#checking-abilities)
+1. [More examples](https://mattstauffer.co/blog/acl-access-control-list-authorization-in-laravel-5-1)
