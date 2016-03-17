@@ -16,3 +16,7 @@ for more details, please refer to the https://laravel.com/docs/5.0/controllers
 `# ./artisan migrate`
 
 for more information, please read the following: https://laravel.com/docs/5.2/migrations
+
+# Middleware
+
+`# ./artisan make:middleware AdMiddleware`
