@@ -17,6 +17,13 @@ for more details, please refer to the https://laravel.com/docs/5.0/controllers
 
 for more information, please read the following: https://laravel.com/docs/5.2/migrations
 
+# Create Seeder
+`./artisan make:seeder NewsTableSeeder`
+
+# Run Seeder
+`./artisan db:seed --class=NewsTableSeeder`
+
+
 # Middleware
 
 `# ./artisan make:middleware AdMiddleware`
