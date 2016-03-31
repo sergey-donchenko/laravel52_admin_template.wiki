@@ -33,4 +33,6 @@ for more information, please read the following: https://laravel.com/docs/5.2/mi
 Here you can find an [example](https://scotch.io/tutorials/create-a-real-time-shoutbox-with-laravel-events) how to use the Laravel events.
 
 `# ./artisan make:event ActionDone`
+
 `# ./artisan make:listener ThingToDoAfterEventWasFired --event="ActionDone"`
+
